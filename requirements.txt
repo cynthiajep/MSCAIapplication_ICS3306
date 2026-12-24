@@ -1,0 +1,7 @@
+apache-airflow==3.4.1
+fastapi==0.168.1
+mlflow==3.19.0
+pandas==2.2.3
+scikit-learn==1.6.1
+uvicorn==0.58.0
+xgboost==3.4.1
